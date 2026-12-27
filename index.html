@@ -1,0 +1,121 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Professor sem Retrabalho — prova A/B/C com gabarito</title><meta name="description" content="Cole suas questões e gere prova versões A, B e C com alternativas embaralhadas, gabarito automático, cartão-resposta e modo acessível. Grátis, sem login.">
+<meta name="theme-color" content="#6d28d9"><meta property="og:title" content="Professor sem Retrabalho"><meta property="og:description" content="Prova A/B/C com gabarito automático e cartão-resposta, grátis no navegador."><meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236d28d9'/%3E%3Cpath d='M28 52l14 14 30-34' stroke='white' stroke-width='11' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f6f3ff;color:#1e1b2e}
+header{background:linear-gradient(135deg,#2e1065,#6d28d9 55%,#0e7490);color:#fff;padding:28px 18px 34px}
+.wrap{max-width:1120px;margin:auto}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.02;margin:.2em 0}.sub{font-size:1.12rem;opacity:.94;max-width:34em}
+.hero img{width:100%;border-radius:22px;box-shadow:0 18px 50px #0006;aspect-ratio:1200/640;object-fit:cover}
+.badge{display:inline-block;background:#facc15;color:#422006;font-weight:800;border-radius:999px;padding:6px 12px}
+main{padding:22px 16px 50px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:#fff;border:1px solid #e5defc;border-radius:20px;padding:20px;box-shadow:0 8px 28px #4c1d9514}
+label{font-weight:750;display:block;margin:14px 0 6px}input,textarea,select{width:100%;border:1.5px solid #c9bdf5;border-radius:12px;padding:12px;font:inherit;background:#fff}
+textarea{min-height:300px;line-height:1.45}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button,.btn{min-height:52px;border:0;border-radius:14px;padding:13px 18px;font:inherit;font-weight:850;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.primary{background:#6d28d9;color:#fff}.accent{background:#facc15;color:#422006}.ghost{background:#ede9fe;color:#4c1d95}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.help{background:#ecfeff;border-left:5px solid #0891b2;border-radius:12px;padding:12px 14px}.small{font-size:.92rem;color:#5b5470}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:650}.check input{width:24px;height:24px;flex:0 0 auto}
+#saida{margin-top:22px}.sheet{background:#fff;border:1px solid #ddd;border-radius:8px;padding:34px;margin:0 auto 22px;max-width:820px;box-shadow:0 8px 30px #0002}
+.sheet h2{text-align:center;margin:.1em 0}.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;border-block:2px solid #222;padding:10px 0;margin:16px 0}
+.q{break-inside:avoid;margin:20px 0}.q p{margin:0 0 8px}.alt{margin:5px 0 5px 24px}
+.key{display:flex;flex-wrap:wrap;gap:10px}.key span{border:1.5px solid #222;border-radius:8px;padding:7px 10px;font-weight:800}
+table{border-collapse:collapse;width:100%}th,td{border:1.2px solid #222;padding:8px;text-align:center}.bubble{display:inline-block;width:24px;height:24px;line-height:22px;border:1.6px solid #222;border-radius:50%;font-weight:700}
+.accessible .sheet{font-size:1.5rem;line-height:1.65}.accessible .sheet *{color:#000!important}.accessible .alt{margin-block:12px}
+footer{text-align:center;padding:28px;color:#5b5470}.cta{background:#2e1065;color:#fff;border-radius:22px;padding:26px;margin-top:22px}
+@media(max-width:820px){.hero,.grid{grid-template-columns:1fr}.row,.meta{grid-template-columns:1fr}.sheet{padding:22px 16px}button,.btn{width:100%}}
+@media print{header,main>.wrap>.grid,.cta,footer,.noprint{display:none!important}body{background:#fff}main{padding:0}.sheet{box-shadow:none;border:0;border-radius:0;max-width:none;margin:0;padding:0;page-break-after:always}.sheet:last-child{page-break-after:auto}@page{size:A4;margin:12mm}}
+</style></head><body>
+<header><div class="wrap hero"><div><span class="badge">Grátis • sem login • sem enviar dados</span><h1>Professor sem Retrabalho</h1><p class="sub">Cole suas questões e gere a prova em versões <b>A, B e C</b>, com alternativas embaralhadas, <b>gabarito automático</b>, cartão-resposta e modo acessível para imprimir.</p><div class="actions"><a class="btn accent" href="#ferramenta">Criar minha prova</a><button class="ghost" id="exemploTopo" type="button">Ver exemplo pronto</button></div></div><img src="img/hero.webp" alt="Professores organizando provas versões A, B e C com ajuda de um robô educacional"></div></header>
+<main id="ferramenta"><div class="wrap"><div class="grid">
+<section class="card"><h2>1. Dados da prova</h2>
+<div class="row"><div><label for="escola">Escola</label><input id="escola" placeholder="Nome da escola"></div><div><label for="professor">Professor(a)</label><input id="professor" placeholder="Seu nome"></div></div>
+<div class="row"><div><label for="disciplina">Disciplina</label><input id="disciplina" placeholder="Ex.: Robótica"></div><div><label for="turma">Turma / data</label><input id="turma" placeholder="Ex.: 3º ano • 10/02/2027"></div></div>
+<label for="titulo">Título da prova</label><input id="titulo" value="Avaliação">
+<label class="check"><input type="checkbox" id="acessivel"><span>Modo acessível: fonte grande, alto contraste e mais espaçamento</span></label>
+<label class="check"><input type="checkbox" id="embaralharQuestoes" checked><span>Embaralhar também a ordem das questões nas versões B e C</span></label>
+<div class="help"><b>Privacidade:</b> tudo acontece no seu navegador. Nenhuma questão ou nome de aluno é enviado para servidor.</div>
+</section>
+<section class="card"><h2>2. Cole as questões</h2>
+<p class="small">Formato simples: enunciado, alternativas com <b>a)</b> <b>b)</b> <b>c)</b> <b>d)</b> e marque a correta com <b>*</b> no começo da alternativa. Separe as questões com uma linha em branco.</p>
+<textarea id="questoes" aria-label="Questões da prova" placeholder="Qual sensor mede distância?&#10;a) DHT11&#10;*b) Ultrassônico HC-SR04&#10;c) LDR&#10;d) Buzzer"></textarea>
+<div class="actions"><button class="primary" id="gerar" type="button">Gerar versões A, B e C</button><button class="ghost" id="exemplo" type="button">Carregar exemplo</button><button class="accent" id="imprimir" type="button">Imprimir / salvar PDF</button></div>
+<p class="small" id="status" role="status"></p></section></div>
+<section id="saida" aria-live="polite"></section>
+<section class="cta"><h2>Quer entrar na lista da Aula Pronta?</h2><p>Esta ferramenta é gratuita. Estou montando a <b>Aula Pronta</b>, com aulas completas de tecnologia, robótica e programação. Entre na lista para saber quando abrir.</p><div class="actions"><a class="btn accent" href="https://mattheusbayer.github.io/links/" target="_blank" rel="noopener">Conhecer os materiais do Matheus</a><a class="btn ghost" href="https://wa.me/5543998245660?text=Quero%20saber%20da%20Aula%20Pronta" target="_blank" rel="noopener">Falar no WhatsApp</a></div></section>
+</div></main><footer>Professor sem Retrabalho • criado por Matheus Bayer, professor de robótica, IA e programação • Ibaiti-PR</footer>
+<script>
+const $=id=>document.getElementById(id);
+const exemplo=`Qual sensor é usado para medir temperatura e umidade do ar?
+*a) DHT11
+b) LDR
+c) Buzzer
+d) Servo motor
+
+No Arduino, qual pino é usado para enviar sinal digital para um LED?
+a) GND
+b) 5V
+*c) Pino digital 13
+d) AREF
+
+O que significa a sigla IA?
+a) Internet Avançada
+*b) Inteligência Artificial
+c) Interface Analógica
+d) Informação Automática
+
+Na cifra de César com deslocamento 3, a letra A vira qual letra?
+a) B
+b) C
+*c) D
+d) E
+
+Qual componente emite luz quando recebe corrente?
+a) Resistor
+b) Capacitor
+c) Transistor
+*d) LED`;
+function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function parse(txt){
+ const blocks=txt.trim().split(/\n\s*\n/).filter(Boolean); const qs=[]; const errors=[];
+ blocks.forEach((b,bi)=>{const lines=b.split('\n').map(x=>x.trim()).filter(Boolean); const alts=[]; const stem=[]; let restarts=0;
+  for(const line of lines){const m=line.match(/^(\*)?\s*([a-eA-E])[).:-]\s*(.+)$/); if(m){if(m[2].toLowerCase()==='a'&&alts.length)restarts++; alts.push({text:m[3],correct:!!m[1]});} else stem.push(line.replace(/^\d+[).:-]\s*/,''));}
+  const n=bi+1;
+  if(restarts)errors.push(`Questão ${n}: parece haver duas questões sem linha em branco entre elas.`);
+  if(!stem.length)errors.push(`Questão ${n}: falta o enunciado.`);
+  if(alts.length<2)errors.push(`Questão ${n}: precisa de pelo menos 2 alternativas.`);
+  if(alts.length>5)errors.push(`Questão ${n}: máximo de 5 alternativas.`);
+  const correct=alts.filter(a=>a.correct).length;
+  if(correct!==1)errors.push(`Questão ${n}: marque exatamente uma alternativa correta com *.`);
+  if(alts.some(a=>/todas as anteriores|nenhuma das anteriores|anteriores estão corretas/i.test(a.text)))errors.push(`Questão ${n}: alternativa dependente da ordem detectada. Reescreva antes de embaralhar.`);
+  if(stem.length&&alts.length>=2&&alts.length<=5&&correct===1&&!restarts)qs.push({stem:stem.join(' '),alts});});
+ return{qs,errors};}
+function seeded(seed){let x=seed;return()=>{x=(x*1664525+1013904223)>>>0;return x/4294967296}}
+function shuffled(arr,rand){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function version(qs,letter,seed,shuffleQ){
+ const rand=seeded(seed); let order=qs.map((q,i)=>({q,i})); if(shuffleQ&&letter!=='A')order=shuffled(order,rand);
+ const items=order.map(({q,i})=>{const alts=letter==='A'?q.alts:shuffled(q.alts,rand);return{stem:q.stem,alts,original:i+1,answer:alts.findIndex(a=>a.correct)}});
+ return{letter,items};}
+function sheet(v){
+ const letters='ABCDE'; const meta=`<div class="meta"><span><b>Escola:</b> ${esc($('escola').value||'________________________')}</span><span><b>Professor(a):</b> ${esc($('professor').value||'________________________')}</span><span><b>Disciplina:</b> ${esc($('disciplina').value||'________________________')}</span><span><b>Turma/data:</b> ${esc($('turma').value||'________________________')}</span><span><b>Aluno(a):</b> ________________________</span><span><b>Versão:</b> ${v.letter}</span></div>`;
+ const qs=v.items.map((q,i)=>`<div class="q"><p><b>${i+1}.</b> ${esc(q.stem)}</p>${q.alts.map((a,j)=>`<div class="alt"><b>${letters[j].toLowerCase()})</b> ${esc(a.text)}</div>`).join('')}</div>`).join('');
+ return `<article class="sheet"><h2>${esc($('titulo').value||'Avaliação')} — Versão ${v.letter}</h2>${meta}${qs}</article>`;}
+function keySheet(versions){
+ return `<article class="sheet"><h2>Gabarito do professor</h2>${versions.map(v=>`<h3>Versão ${v.letter}</h3><div class="key">${v.items.map((q,i)=>`<span>${i+1}: ${'ABCDE'[q.answer]}</span>`).join('')}</div>`).join('')}<p class="small">Confira uma questão de cada versão antes de aplicar. O gabarito acompanha o embaralhamento automaticamente.</p></article>`;}
+function cardSheet(maxAlt,count){
+ const rows=Array.from({length:count},(_,i)=>`<tr><td><b>${i+1}</b></td>${Array.from({length:maxAlt},(_,j)=>`<td>${j<window.__altCounts[i]?`<span class="bubble">${'ABCDE'[j]}</span>`:'—'}</td>`).join('')}</tr>`).join('');
+ return `<article class="sheet"><h2>Cartão-resposta</h2><div class="meta"><span><b>Aluno(a):</b> ________________________</span><span><b>Turma:</b> ________________________</span><span><b>Disciplina:</b> ${esc($('disciplina').value||'________________________')}</span><span><b>Versão:</b> ____</span></div><p>Preencha completamente a bolinha da alternativa escolhida.</p><table><tr><th>Questão</th>${Array.from({length:maxAlt},(_,j)=>`<th>${'ABCDE'[j]}</th>`).join('')}</tr>${rows}</table></article>`;}
+function gerar(){
+ const parsed=parse($('questoes').value);const qs=parsed.qs;
+ if(parsed.errors.length||!qs.length){$('saida').innerHTML='';$('status').textContent='Corrija antes de gerar: '+(parsed.errors.join(' ')||'nenhuma questão válida encontrada.');return false}
+ const shuffleQ=$('embaralharQuestoes').checked;
+ const versions=[version(qs,'A',11,false),version(qs,'B',2027,shuffleQ),version(qs,'C',7331,shuffleQ)];
+ document.body.classList.toggle('accessible',$('acessivel').checked);
+ $('saida').innerHTML=versions.map(sheet).join('')+keySheet(versions)+(window.__altCounts=qs.map(q=>q.alts.length),cardSheet(Math.max(...qs.map(q=>q.alts.length)),qs.length));
+ $('status').textContent=`Pronto: ${qs.length} questão(ões), versões A, B e C, gabarito e cartão-resposta gerados.`;
+ $('saida').scrollIntoView({behavior:'smooth'});return true;}
+function loadExample(){$('questoes').value=exemplo;$('disciplina').value='Robótica e Tecnologia';$('titulo').value='Avaliação de Robótica';gerar()}
+$('gerar').onclick=gerar;$('exemplo').onclick=loadExample;$('exemploTopo').onclick=loadExample;
+$('imprimir').onclick=()=>{if(gerar())window.print()};
+$('acessivel').onchange=()=>document.body.classList.toggle('accessible',$('acessivel').checked);
+</script></body></html>
